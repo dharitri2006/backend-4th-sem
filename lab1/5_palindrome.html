@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>palindrome</title>
+</head>
+<body>
+    <script>
+        a=parseInt(prompt("enter a number: "))
+        temp=a
+        revNum=0
+
+        while(a>0){
+            rem=a%10
+            revNum=revNum*10+rem
+            a=parseInt(a/10)
+        }
+
+        if(temp==revNum){
+            document.write("number is palindrome..")
+        }
+        else{
+            document.write("number is not palindrome..")
+        }
+    </script>
+</body>
+</html>

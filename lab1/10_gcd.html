@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        a=parseInt(prompt("enter first number: "))
+        b=parseInt(prompt("enter second number: "))
+        if(a>b){
+            temp=a
+            a=b
+            b=temp
+        }
+        for(i=a;i>0;i--){
+            if(a%i==0 && b%i==0){
+                document.write(i)
+                break
+            }
+        }
+    </script>
+</body>
+</html>
